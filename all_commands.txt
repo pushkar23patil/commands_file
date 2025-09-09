@@ -1,0 +1,16 @@
+mkdir      :-mkdir is a command used to create a new directory (folder)
+touch      :-The touch command is used to create a new empty file
+git clone  :- git clone is a Git command used to copy (clone) a remote repository from GitHub (or any Git server) to your local machine.
+ls         :- The ls command is used to list the files and folders in the current directory.
+git add    :-The git add command is used to stage changes in your working directory, preparing them to be committed.
+git commit :-The git commit command is used to save your staged changes into the local Git repository history.
+git push   :-git push is the command used to upload your local commits to a remote repository
+cd         :-cd stands for change directory and is used to move between folders in the command line (including Git Bash).
+ls -la     :-This command is used in Git Bash (and other Unix-like terminals) to list all files and folders, including hidden ones, with detailed info.
+vi         :-vi is a classic text editor you can use directly in the terminal (including Git Bash) to create or edit files
+            for example(vi app.txt)
+rm         :-The rm command is used to remove (delete) files in Git Bash or Unix-like terminals.
+             for example(rm app.txt)
+mv         :-The mv command is used to move or rename files and directories in Git Bash
+            for example(mv app.txt)
+
